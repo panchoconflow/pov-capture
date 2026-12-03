@@ -4,7 +4,7 @@ Record Minecraft gameplay and import the take into Blender with an animated came
 
 ## Downloads
 
-- [minecraft-pov-capture-1.22.11+26.3.jar](https://raw.githubusercontent.com/panchoconflow/pov-capture/refs/heads/main/downloads/beta-1/minecraft-pov-capture-1.22.11%2B26.3.jar) — Minecraft Java 26.3, Fabric Loader 0.20.1 or newer, Java 25.
+- [minecraft-pov-capture-1.22.18+26.3.jar](https://raw.githubusercontent.com/panchoconflow/pov-capture/refs/heads/main/downloads/minecraft-pov-capture-1.22.18%2B26.3.jar) — Minecraft Java 26.3, Fabric Loader 0.20.1 or newer, Java 25.
 - [Minecraft-POV-Blender-5.2-v1.11.14.zip](https://raw.githubusercontent.com/panchoconflow/pov-capture/refs/heads/main/downloads/beta-1/Minecraft-POV-Blender-5.2-v1.11.14.zip) — Blender 5.2 add-on. Install the ZIP directly.
 
 [Public Beta 1](https://github.com/panchoconflow/pov-capture/releases/tag/v0.1.0-beta.1)
