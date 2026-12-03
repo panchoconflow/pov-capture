@@ -11,6 +11,7 @@ Record Minecraft gameplay and import the take into Blender with an animated came
 
 ## Features
 
+- **Dynamic Minecraft lighting.** When world time is recorded, Blender uses the captured sky and block lighting to reproduce how the terrain brightens and darkens throughout the take, from gradual sunsets to instant time changes made with commands.
 - Record camera motion, field of view, terrain changes, supported entities, their worn armor, and world time.
 - Capture animated arrows, spectral arrows, tridents, boats, and minecarts as 3D models. Chest lids are captured in Automatic Region and POV Only mode when 3D Entities is enabled.
 - Capture the visible rain, snow, and lightning mesh from Minecraft. Compatible 3D particles include block and item sprites.
